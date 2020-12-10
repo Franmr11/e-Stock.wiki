@@ -1,0 +1,5 @@
+En resumidas palabras éste proyecto consiste en la realización de una **aplicación web** cuyo principal cometido es la **organización**, enfocada en el sector comercial. 
+
+¿Qué quiere decir esto? Sencillo, es una aplicación que tiene un objetivo claro, ayudar a mantener organizado el inventario de tu empresa, ya que se adapta a todo tipo de comercios, tanto los destinados a la venta online, como los destinados a vender de forma física.
+
+El nombre de este proyecto (**e-Stock**) esta basado en un juego de palabras, la letra e representa los comercios electronicos, a la vez que conjunto al resto del nombre forma el anglicismo Estock, representando el control de la mercancía de un almacén que es el uso principal de esta aplicación.
